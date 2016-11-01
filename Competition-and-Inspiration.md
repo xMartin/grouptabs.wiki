@@ -1,0 +1,58 @@
+# Competition / Inspiration
+
+## Splitwise
+
+https://www.splitwise.com
+
+> Split expenses with friends.
+> Share bills and IOUs.   Make sure everyone gets paid back.   Totally free for web, iPhone, and Android.
+
+Does everything Grouptabs does feature-wise and much more. It feels more complex due to more features / use-cases and it's very explicit about amounts and paying back.
+
+Grouptabs tries to be simpler and focuses on not focusing on money.
+
+## iCashBox
+
+https://itunes.apple.com/us/app/icashbox/id423247835
+
+> iCashBox is an App that makes managing your deposits and withdrawals with friends easy. No matter what kind of personal cash system you have, iCashBox helps you to keep track of the tab and shows you who owes who, and what has been bought.
+
+Quite similar to Grouptabs but iOS-only and no collaboration (single-user).
+
+## Splittr
+
+http://www.splittrapp.com
+
+> Splittr helps you to split costs between you and your friends. It is perfect for vacations, weekend trips, nights with friends or even for the household. Simply add expenses as you go and Splittr will tell you who is next to pay, who needs to pay what to whom or it generates an entire report at the end which you can email to your friends. 
+
+iOS-only and no collaboration (single-user).
+
+## BillPin
+
+http://www.billpin.com/
+
+> Group expenses made easy.
+
+Very similar goal as Grouptabs but seems to be not maintained any more.
+
+## Cash Trails
+
+http://cashtrails.com
+
+## venmo
+
+> Make and share payments
+> Connect with people, send money for free, and
+cash out to any bank overnight.
+
+iOS and Android. Includes actually transferring money.
+
+## Divvy
+
+http://www.divvythatup.com
+
+Crazy iOS app taking care of splitting a bill in a restaurant.
+
+## http://divvy.meteor.com
+
+Meteor.js experiment.
