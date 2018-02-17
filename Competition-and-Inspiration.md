@@ -11,6 +11,16 @@ Does everything Grouptabs does feature-wise and much more. It feels more complex
 
 Grouptabs tries to be simpler and focuses on not focusing on money.
 
+## Tricount
+
+https://www.tricount.com
+
+> The solution for organizing group expenses.
+> Perfect when organizing group activities like trips, holidays, meals or when sharing flat expenses with roommates!
+> Make your life easier - let everybody add their own expenses and Tricount will calculate for you all the payments in order to stay on balance!
+
+Pretty much exactly the same as Grouptabs. They have native apps, web, support offline and focus and simplicity.
+
 ## iCashBox
 
 https://itunes.apple.com/us/app/icashbox/id423247835
