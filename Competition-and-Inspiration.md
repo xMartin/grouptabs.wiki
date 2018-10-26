@@ -66,3 +66,14 @@ Crazy iOS app taking care of splitting a bill in a restaurant.
 ## http://divvy.meteor.com
 
 Meteor.js experiment.
+
+## trek/split
+
+http://treksplit.com
+
+> take the busy work out of splitting up expenses between your friends.
+> no registration. no cost.
+
+Very similar to Grouptabs, also doing the no-registration way with hashes. The interface is very difficult though, to the extent they even have a "Help" to enable which explains _a lot_. They don’t do splitting of a single expense apparently as every expense is tied to and listed under a person. They also do an additional breakdown of who owes whom how much, which is a bit duplicating the +/- list.
+
+:+1: Good things they do: You can put in an email to invite others. And you can set a passcode for a group for further protection.
