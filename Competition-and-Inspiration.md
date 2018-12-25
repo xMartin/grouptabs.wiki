@@ -21,6 +21,17 @@ https://www.tricount.com
 
 Pretty much exactly the same as Grouptabs. They have native apps, web, support offline and focus and simplicity.
 
+## Tabbt
+
+https://tabbt.com/
+
+> Spend it together.
+
+> Tabbt is the companion for your everyday life.
+> Sending money to friends and sharing payments has never been easier. In a nutshell, Tabbt is the new way to pay – shared, free, fast and secure.
+
+iOS and Android apps. Seems to focus on the integrated payment solution.
+
 ## iCashBox
 
 https://itunes.apple.com/us/app/icashbox/id423247835
