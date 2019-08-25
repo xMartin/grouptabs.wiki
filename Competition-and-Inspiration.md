@@ -11,6 +11,26 @@ Does everything Grouptabs does feature-wise and much more. It feels more complex
 
 Grouptabs tries to be simpler and focuses on not focusing on money.
 
+## Splid
+
+https://splid.app
+
+> Split bills, not friendships
+
+✅ Offline-capable
+
+✅ Collaborative
+
+✅ Nologin
+
+✅ iOS
+
+✅ Android
+
+❌ Web app
+
++ Currencies
+
 ## Tricount
 
 https://www.tricount.com
