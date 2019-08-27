@@ -31,6 +31,20 @@ https://splid.app
 
 + Currencies
 
+## kittysplit
+
+https://www.kittysplit.com
+
+> Easy splitting of group expenses
+
+✅ Web
+
+✅ Collaborative
+
+✅ Nologin
+
++ Currencies
+
 ## Tricount
 
 https://www.tricount.com
